@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Fitness Tracker Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="menu">
+                <i class="fas fa-home"></i>
+                <i class="fas fa-user"></i>
+                <i class="fas fa-chart-line"></i>
+                <i class="fas fa-calendar"></i>
+                <i class="fas fa-cog"></i>
+            </div>
+        </aside>
+        <main class="main">
+            <header class="header">
+                <div id="smenu">
+                    <div class="divv">
+                    </div>
+                    <i id="logo" class="fas fa-bars"></i>
+                    <div class="empty-box">
+                        <div class="extra">
+                            <div class="menu">
+                                <i class="fas fa-home">Home</i>
+                                <i class="fas fa-user">User</i>
+                                <i class="fas fa-chart-line">Chart-Line</i>
+                                <i class="fas fa-calendar">Calendar</i>
+                                <i class="fas fa-cog">contacts</i>
+                            </div>
+                            <div class="account-buttons">
+                               <button class="logoutBtn">Logout</button>
+                                <button class="deleteAccountBtn">Delete Account</button>
+                            </div>
+                             <div class="screenbut">
+                                <button class="logoutBtn">Logout</button>
+                                <button class="deleteAccountBtn">Delete Account</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h1>Hi!</h1>
+                    <p>Let's take a look at your activity today</p>
+                </div>
+                <div class="header-right">
+                    <input type="text" placeholder="Search for health data">
+                    <button class="upgrade-btn">Upgrade</button>
+                </div>
+                <div class="account-buttons">
+                    <button class="logoutBtn">Logout</button>
+                    <button class="deleteAccountBtn">Delete Account</button>
+                </div>
+
+            </header>
+            <section class="top-section">
+                <div class="card workout-card">
+                    <h3>Your Workout Results for Today</h3>
+                    <div class="workout-stats">
+                        <div class="circle black">
+                            <span id="workoutHours">0 hrs</span>
+                        </div>
+                        <div class="circle yellow">
+                            <span id="caloriesBurned">0 kcal</span>
+                        </div>
+                        <div class="circle red">
+                            <span id="stepDisplay">0 steps</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card calendar-card">
+                    <h3>Your Training Days</h3>
+
+                    <div class="calendar">
+
+                        <div class="calendar-header">
+                            <span id="monthYear">February 2026</span>
+                            <div class="cal-nav">
+                                <i class="fas fa-chevron-left" id="prevMonth"></i>
+                                <i class="fas fa-chevron-right" id="nextMonth"></i>
+                            </div>
+                        </div>
+
+                        <div class="calendar-days">
+                            <span>Mo</span>
+                            <span>Tu</span>
+                            <span>We</span>
+                            <span>Th</span>
+                            <span>Fr</span>
+                            <span>Sa</span>
+                            <span>Su</span>
+                        </div>
+
+                        <div class="calendar-dates" id="calendarDates">
+                            <span>1</span>
+                            <span>2</span>
+                            <span>3</span>
+                            <span>4</span>
+                            <span>5</span>
+                            <span>6</span>
+                            <span>7</span>
+                            <span>8</span>
+                            <span>9</span>
+                            <span>10</span>
+                            <span>11</span>
+                            <span>12</span>
+                            <span>13</span>
+                            <span>14</span>
+                            <span>15</span>
+                            <span>16</span>
+                            <span>17</span>
+                            <span>18</span>
+                            <span>19</span>
+                            <span>20</span>
+                            <span>21</span>
+                            <span>22</span>
+                            <span class="active">23</span>
+                            <span>24</span>
+                            <span>25</span>
+                            <span>26</span>
+                            <span>27</span>
+                            <span>28</span>
+                            <span>29</span>
+                            <span>30</span>
+                            <span>31</span>
+                        </div>
+
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="bottom-section">
+
+                <div class="card steps-card">
+                    <h3>Steps for Today</h3>
+                    <p>Goal: <span id="stepGoalText">8500</span></p>
+                    <input type="number" id="stepInput" placeholder="Enter today's steps">
+                    <button id="saveSteps">Save Steps</button>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="stepsProgress"></div>
+                    </div>
+                    <p id="stepsPercent"></p>
+                </div>
+
+                <div class="card weight-card">
+                    <h3>Weight Loss Plan</h3>
+                    <p>Current Weight: <span id="currentWeightText">0</span> kg</p>
+                    <p>Target Weight: <span id="targetWeightText">0</span> kg</p>
+                    <input type="number" id="currentWeightInput" placeholder="Current weight">
+                    <input type="number" id="targetWeightInput" placeholder="Target weight">
+                    <button id="saveWeight">Save</button>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="weightProgress"></div>
+                    </div>
+                    <p id="weightPercent"></p>
+                </div>
+
+                <div class="card habits-card">
+                    <div class="habits-header">
+                        <h3>My Habits</h3>
+                        <button id="addHabitBtn">Add New +</button>
+                    </div>
+                    <input type="text" id="searchHabit" placeholder="Search habits..." class="habit-search">
+                    <div id="habitsList"></div>
+                </div>
+
+            </section>
+
+
+
+        </main>
+
+    </div>
+
+   <div id="habitModal" class="modal">
+    <div class="modal-content">
+        <h3>Add New Habit</h3>
+
+        <input type="text" id="habitTitle" placeholder="Habit Name">
+        <input type="text" id="habitTrainer" placeholder="Trainer Name">
+        <input type="number" id="habitSessions" placeholder="Total Sessions">
+
+        <div class="modal-buttons">
+            <button id="cancelHabit">Cancel</button>
+            <button id="saveHabit">Save Habit</button>
+        </div>
+        
+
+    </div>
+</div>
+
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,107 @@
+body{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  min-height: 100vh;
+  margin: 0;
+  overflow: hidden;
+  background: 
+  linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url('https://images.pexels.com/photos/3823039/pexels-photo-3823039.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+box-sizing: border-box;
+
+}
+
+.registercontainer {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    padding: 20px;
+    border: none;
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    border-radius: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+#registerform input:focus {
+    border-color: #28a745;
+    box-shadow: 0 0 8px rgba(40, 167, 69, 0.4);
+}
+
+.registercontainer input,
+p {
+    display: flex;
+    margin: 20px;
+    font-size: 15px;
+    padding: 10px;
+    width: 300px;
+    height: 30px;
+    transition: 0.3s;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.registercontainer button {
+    margin-left: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #28a745;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 90%;
+    height: 45px;
+}
+
+#registerform button:hover {
+    background: #218838;
+    transform: scale(1.05);
+}
+
+@media (max-width: 480px) {
+
+  body {
+    padding: 10px;
+    background-size: cover;
+
+  }
+
+  .registercontainer {
+    padding: 20px;
+    max-width: 240px;
+  }
+
+  h1 {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+
+  #registerform input {
+    width: 80%;
+    box-sizing: border-box;
+  }
+
+  #registerform button {
+    height: 38px;
+    font-size: 14px;
+    width: 80%;
+  }
+
+  p {
+    font-size: 13px;
+    width: 72%;
+  }
+}

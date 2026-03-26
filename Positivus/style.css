@@ -1,0 +1,793 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+body {
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+.head {
+    width: 36px;
+    height: 36px;
+}
+
+.h2 {
+    width: 36px;
+    height: 36px;
+}
+
+#box1 {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+
+}
+
+.sbox {
+    display: flex;
+    gap: 5px;
+    justify-content: space-between;
+    font-size: 30px;
+}
+
+.s2box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    color: black;
+}
+
+.h1 .extra {
+    border: 1px solid black;
+    border-radius: 14px;
+    padding: 12px 30px;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.extra button {
+    background-color: white;
+    color: black;
+    font-size: 16px;
+    font-family: Space Grotesk;
+    padding-left: 35px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    padding-right: 35px;
+}
+
+.whole {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    gap: 20%;
+}
+
+.left p {
+    margin-top: 20px;
+}
+
+.left button {
+    margin-top: 20px;
+}
+
+.right img {
+    width: 300px;
+    height: 300px;
+    margin-right: 80px;
+}
+
+.images {
+    display: flex;
+    gap: 8%;
+    justify-content: space-between;
+    margin-top: 50px;
+
+
+}
+
+.all img {
+    width: 120px;
+    height: 40px;
+}
+
+.sub1 {
+    display: flex;
+    gap: 8%;
+    margin-top: 50px;
+    width: 50%;
+}
+
+.sub1 h2 {
+    border: 2px;
+    color: black;
+    background-color: rgb(188, 229, 6);
+    padding: 5px;
+}
+
+.down img {
+    width: 30px;
+    height: 30px;
+    gap: 15px;
+}
+
+.down {
+    gap: 20px;
+    display: flex;
+    align-items: center;
+
+}
+
+.three {
+    display: flex;
+    gap: 200px;
+}
+
+.new1 :first-child {
+    font-size: 30px;
+    color: black;
+}
+
+.first,
+.sec {
+    border: 2px solid black;
+    width: 100%;
+    height: 30vh;
+    border-radius: 30px;
+    margin-top: 50px;
+}
+
+.first {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.new1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+img {
+    width: 180px;
+    height: 180px;
+}
+
+.let {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    border: 2px grey solid;
+    margin-top: 80px;
+    border-radius: 30px;
+    padding: 40px;
+    background-color: #F3F3F3;
+    line-height: 1.8;
+}
+
+
+button {
+    color: white;
+    background-color: black;
+    padding: 20px;
+    border-radius: 14px;
+}
+
+.img1 {
+    width: 400px;
+    height: 280px;
+}
+
+.case {
+    display: flex;
+    gap: 9%;
+    margin-top: 60px;
+    margin-bottom: 30px;
+    width: 90%;
+}
+
+.case h2 {
+    background-color: greenyellow;
+    color: black;
+    font-size: 25px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.case p {
+    font-size: 25px;
+    width: 60%;
+}
+
+.block {
+    border: 2px solid red;
+}
+
+.leftrow {
+    display: flex;
+    align-items: center;
+}
+
+.rightrow {
+    display: flex;
+}
+
+.black {
+    display: flex;
+    border: 2px solid black;
+    border-radius: 30px;
+    margin-top: 60px;
+    padding: 40px;
+    gap: 10%;
+    font-size: 22px;
+    color: white;
+    background-color: black;
+
+}
+
+.black1 {
+    display: flex;
+    flex-direction: column;
+}
+
+.black1 :nth-child(2) {
+    margin-top: 20px;
+    color: greenyellow;
+
+}
+
+.black1 p i {
+    margin-left: 10px;
+}
+
+.line {
+    height: 200px;
+}
+
+.step {
+    border: solid 2px black;
+    padding: 35px;
+    border-radius: 30px;
+    margin-top: 40px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    box-shadow: 2px 5px;
+}
+
+.tot {
+    display: flex;
+    gap: 1%;
+}
+
+.totside {
+    display: flex;
+    gap: 2%;
+}
+
+.tot {
+    width: 100%;
+    display: flex;
+    width: 100%;
+    align-items: center;
+}
+
+.totsidegap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.totside button {
+    border-radius: 50%;
+    background-color: white;
+    color: black;
+    font-size: 25px;
+}
+
+.totsidegap button {
+    border-radius: 50%;
+    background-color: white;
+    color: black;
+    font-size: 25px;
+}
+
+.dec {
+    margin: 40px;
+    margin-left: 5px;
+}
+
+.step1 {
+    font-size: 30px;
+}
+
+.leftrow {
+    display: flex;
+    align-items: end;
+}
+
+.imgpos img {
+    width: 97.82px;
+    height: 97.82px;
+}
+
+.namepos {
+    padding-left: 20px;
+}
+
+.namepos h2 {
+    font-size: 20px;
+}
+
+.namepos p {
+    font-size: 18px;
+}
+
+.block {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    padding: 40px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 45px;
+    box-shadow: 0px 5px;
+    border: 1px solid black;
+}
+
+.threerow {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 5%;
+    margin-top: 30px;
+    align-items: stretch;
+}
+
+.outerbut {
+    display: flex;
+    justify-content: end;
+    margin-top: 30px;
+
+}
+
+.innerbut {
+    display: flex;
+    width: 200px;
+    padding: 15px;
+    justify-content: center;
+    border: black 1px solid;
+    border-radius: 14px;
+    background-color: #191A23;
+    color: white;
+}
+
+.dir {
+    background-color: #191A23;
+    padding: 50px;
+    border-radius: 45px;
+}
+
+.dirbox {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 18px;
+    line-height: 1.5;
+    gap: 50px;
+}
+
+.sepbox {
+    display: flex;
+    gap: 80px;
+    justify-content: center;
+}
+
+.dir img {
+    width: 50%;
+    height: auto;
+    margin-left: 40px;
+}
+
+.content {
+    color: white;
+    width: 100%;
+    height: auto;
+    border: 2px solid #b9ff66;
+    border-radius: 40px;
+    padding: 20px;
+}
+
+.sendbut {
+    margin-top: 20px;
+}
+
+.details {
+
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.details :first-child {
+    color: #b9ff66;
+}
+
+.stars {
+    display: flex;
+    justify-content: center;
+}
+
+.stars img {
+    align-items: center;
+    margin-top: 40px;
+    width: 300px;
+
+}
+
+.details :last-child {
+    color: white;
+}
+
+.formouter {
+    display: flex;
+    justify-content: center;
+}
+
+.forminner {
+    background-color: #F3F3F3;
+    border-radius: 45px;
+    display: flex;
+    padding-top: 60px;
+    padding-right: 100px;
+    padding-bottom: 80px;
+    padding-left: 100px;
+    width: 100%;
+    gap: 20%;
+}
+
+.formbar {
+    border: 1px black solid;
+}
+
+.form1 {
+    display: flex;
+}
+
+.leftform {
+    width: 556px;
+    height: 630px;
+    gap: 30px;
+    flex: 1;
+}
+
+.ffl {
+    display: flex;
+    gap: 40px;
+}
+
+.rightform {
+    width: 648px;
+    height: 580px;
+}
+
+.ffn {
+    width: 556px;
+    height: 457px;
+    gap: 25px;
+}
+
+.detailsform {
+    width: 556px;
+    height: 92px;
+    gap: 5px;
+    margin-top: 30px;
+
+}
+
+.detailsform label {
+    width: 44px;
+    height: 28px;
+    font-size: 16px;
+}
+
+.inputline input {
+    border-radius: 14px;
+    width: 100%;
+    padding-left: 30px;
+    padding-bottom: 18px;
+    padding-right: 30px;
+    padding-top: 18px;
+}
+
+.inputline textarea {
+    width: 556px;
+    height: 190px;
+    padding-left: 30px;
+    padding-bottom: 18px;
+    padding-top: 18px;
+    padding-right: 30px;
+    border-radius: 14px;
+}
+
+.sendbut button {
+    width: 556px;
+    height: 68px;
+    border-radius: 14px;
+    padding-top: 20px;
+    padding-right: 35px;
+    padding-bottom: 20px;
+    padding-left: 35px;
+    gap: 10px;
+}
+
+.rightform {
+    gap: 50px;
+}
+
+.rightform img {
+    width: 700px;
+    height: 600px;
+    padding-right: 40px;
+}
+
+.forminner {
+    gap: 160px;
+}
+
+.downcont {
+    width: 1441px;
+    height: 514px;
+    padding-right: 100px;
+    padding-left: 100px;
+    padding-top: 100px;
+    gap: 10px;
+
+}
+
+.downcontin {
+    width: 1241px;
+    height: 514px;
+    border-top-left-radius: 45px;
+    border-top-right-radius: 45px;
+    padding-top: 55px;
+    padding-right: 60px;
+    padding-bottom: 50px;
+    padding-left: 60px;
+    gap: 50px;
+    background-color: #191A23;
+    color: white;
+}
+
+.soc {
+    display: flex;
+    gap: 20px;
+    margin-left: 60px;
+
+}
+
+.soc img {
+    width: 30px;
+    height: 30px;
+}
+
+.seccont {
+    display: flex;
+    gap: 10%;
+    margin-top: 20px;
+}
+
+.leftcont button {
+    background-color: rgb(188, 229, 6);
+    gap: 20px;
+    border-radius: 7px;
+    width: 130px;
+    height: 26px;
+    padding-top: 5px;
+    color: black;
+    font-size: 16px;
+    margin-bottom: 20px;
+
+}
+
+.leftcont {
+    width: 350px;
+    height: 132px;
+    font-size: 18px;
+    line-height: 1.9;
+    gap: 27px;
+}
+
+.rightcont {
+    display: flex;
+    padding-top: 58px;
+    padding-right: 40px;
+    padding-bottom: 58px;
+    padding-left: 40px;
+    background-color: #292A32;
+    gap: 20px;
+}
+
+.rightcont button {
+    width: 285px;
+    height: 67px;
+    border-radius: 14px;
+    border: 1px white;
+    padding-top: 22px;
+    padding-right: 35px;
+    padding-bottom: 22px;
+    padding-left: 35px;
+}
+
+.rightsub button {
+    background-color: rgb(188, 229, 6);
+    color: black;
+}
+
+.copyright {
+    display: flex;
+    margin-top: 50px;
+
+}
+
+.thirdcont {
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+}
+
+.hd {
+    color: black;
+}
+
+@media (max-width: 480px) {
+
+    body {
+        margin: 0;
+        padding: 12px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    #box1 {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .sbox {
+        display: flex;
+        gap: 5px;
+        font-size: 30px;
+        justify-content: flex-start;
+    }
+
+    .s2box {
+        flex-direction: row;
+        gap: 14px;
+    }
+
+    .hd {
+        font-size: 14px;
+    }
+
+    .extra {
+        display: none;
+    }
+
+    .whole {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    h2 {
+        font-size: 26px !important;
+    }
+
+    p {
+        font-size: 15px !important;
+    }
+
+    .three {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .first {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .let {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .threerow {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .sepbox {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .rightform {
+        display: none;
+    }
+
+    .forminner {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .all img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .leftform,
+    .ffn,
+    .detailsform,
+    .sendbut button {
+        width: 100%;
+    }
+
+    textarea {
+        width: 100%;
+    }
+
+    .downcont,
+    .downcontin {
+        width: 100%;
+        padding: 20px;
+        border-radius: 0;
+    }
+
+    .seccont {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .rightcont {
+        flex-direction: column;
+    }
+
+    .copyright {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .rightcont {
+        margin-top: 30px;
+    }
+
+    .rightcont button {
+        width: 100%;
+        max-width: 100%;
+        text-align: center;
+        margin-left: 10px;
+
+    }
+}

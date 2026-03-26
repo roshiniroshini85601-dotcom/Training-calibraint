@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Org Chart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="org">
+        <div class="node">
+            <div class="con">
+                <div class="avatar">XB</div>
+                <div class="info">
+                    <h4>Xavier Babu</h4>
+                    <p>Chief Executive Officer</p>
+                    <p>Chennai</p>
+                    <p><strong>MANAGEMENT</strong></p>
+                </div>
+                <button class="toggle" onclick="toggle(this)">+</button>
+            </div>
+            <div class="children" style="display:none;">
+                <div class="node">
+                    <div class="con">
+                        <div class="avatar">HR</div>
+                        <div class="info">
+                            <h4>Rini JB</h4>
+                            <p>Director of Human Resource</p>
+                            <p>Chennai</p>
+                            <p>HUMAN RESOURCE</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="node">
+                    <div class="con">
+                        <div class="avatar">HR</div>
+                        <div class="info">
+                            <h4>Karthi M</h4>
+                            <p>Vice President - Engineering</p>
+                            <p>Chennai</p>
+                            <p>ENGINEERING</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="node">
+                    <div class="con">
+                        <div class="avatar">HR</div>
+                        <div class="info">
+                            <h4>Syed Thoufiq</h4>
+                            <p>VP of Delivery & PMO</p>
+                            <p>Chennai</p>
+                            <p>QUALITY ASSURANCE</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="node">
+                    <div class="con">
+                        <div class="avatar">HT</div>
+                        <div class="info">
+                            <h4>HR Team</h4>
+                            <p>HR Business Partner</p>
+                            <p>Chennai</p>
+                            <p>HUMAN RESOURCE</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="node">
+                    <div class="con">
+                        <div class="avatar">SL</div>
+                        <div class="info">
+                            <h4>Jamalul Shafaq S</h4>
+                            <p>Head of Business</p>
+                            <p>Chennai</p>
+                            <p>SALES</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="node">
+                    <div class="con">
+                        <div class="avatar">EN</div>
+                        <div class="info">
+                            <h4>Lepanto Fernando L</h4>
+                            <p>VP of Operations</p>
+                            <p>Chennai</p>
+                            <p>ENGINEERING</p>
+                        </div>
+                        <button class="toggle" onclick="toggle(this)">+</button>
+                    </div>
+                    <div class="children" id="border" style="display:none;">
+                        <div class="node">
+                            <div class="con">
+                                <div class="avatar">KK</div>
+                                <div class="info">
+                                    <h4>karthik K</h4>
+                                    <p>Director of Engineering</p>
+                                    <p>Chennai</p>
+                                    <p>ENGINEERING</p>
+                                </div>
+                            </div>
+                        </div>
+                         <div class="node">
+                                    <div class="con">
+                                        <div class="avatar">D2</div>
+                                        <div class="info">
+                                            <h4>Mathiyarasu P</h4>
+                                            <p>System Engineer</p>
+                                            <p>Chennai</p>
+                                            <p>IT OPERATIONS</p>
+                                        </div>
+                                    </div>
+                                </div>
+                        <div class="node">
+                            <div class="con">
+                                <div class="avatar">D2</div>
+                                <div class="info">
+                                    <h4>Xavier Praveen A</h4>
+                                    <p>Engineering Manager</p>
+                                    <p>Chennai</p>
+                                    <p>ENGINEERING</p>
+                                </div>
+                                <button class="toggle" onclick="toggle(this)">+</button>
+                            </div>
+                            <div class="children" style="display:none;">
+                                <div class="node">
+                                    <div class="con">
+                                        <div class="avatar">D2</div>
+                                        <div class="info">
+                                            <h4>Mohammed Asiq M></h4>
+                                            <p>Software Development Engineering</p>
+                                            <p>Chennai</p>
+                                            <p>ENGINEERING</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="node">
+                                    <div class="con">
+                                        <div class="avatar">D2</div>
+                                        <div class="info">
+                                            <h4>Prabakaran Mathiyalagan></h4>
+                                            <p>Software Development Engineering</p>
+                                            <p>Chennai</p>
+                                            <p>ENGINEERING</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="node">
+                                    <div class="con">
+                                        <div class="avatar">D2</div>
+                                        <div class="info">
+                                            <h4>Maheshwaran Ramesh</h4>
+                                            <p>Software Development Engineering</p>
+                                            <p>Chennai</p>
+                                            <p>ENGINEERING</p>
+                                        </div>
+                                        <button class="toggle" onclick="toggle(this)">+</button>
+
+                                    </div>
+                                    <div class="children" style="display:none;">
+                                        <div class="node">
+                                            <div class="con">
+                                                <div class="avatar">D2</div>
+                                                <div class="info">
+                                                    <h4>Praveen Kumar R</h4>
+                                                    <p>Software Development Engineer</p>
+                                                    <p>Chennai</p>
+                                                    <p>ENGINEERING</p>
+                                                </div>
+                                                <button class="toggle" onclick="toggle(this)">+</button>
+                                            </div>
+                                            <div class="children" style="display:none;">
+                                                <div class="node">
+                                                    <div class="con">
+                                                        <div class="avatar">DM</div>
+                                                        <div class="info">
+                                                            <h4>Dharani M</h4>
+                                                            <p>Software Development Engineer</p>
+                                                            <p>Chennai</p>
+                                                            <p>ENGINEERING</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="node">
+                                                    <div class="con">
+                                                        <div class="avatar">D2</div>
+                                                        <div class="info">
+                                                            <h4>Gowtham R</h4>
+                                                            <p>Software Development Engineer</p>
+                                                            <p>Chennai</p>
+                                                            <p>ENGINEERING</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="node">
+                                            <div class="con">
+                                                <div class="avatar">VP</div>
+                                                <div class="info">
+                                                    <h4>Vishnu Prasath S</h4>
+                                                    <p>Software Development Engineer</p>
+                                                    <p>Chennai</p>
+                                                    <p>ENGINEERING</p>
+                                                </div>
+                                                <button class="toggle" onclick="toggle(this)">+</button>
+                                            </div>
+                                            <div class="children" style="display:none;">
+                                                <div class="node">
+                                                    <div class="con">
+                                                        <div class="avatar">VP</div>
+                                                        <div class="info">
+                                                            <h4>Geetha priya</h4>
+                                                            <p>Software Development Engineer</p>
+                                                            <p>Chennai</p>
+                                                            <p>ENGINEERING</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="node">
+                                                    <div class="con">
+                                                        <div class="avatar">VP</div>
+                                                        <div class="info">
+                                                            <h4>Kapil dev</h4>
+                                                            <p>Software Development Engineer</p>
+                                                            <p>Chennai</p>
+                                                            <p>ENGINEERING</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="node">
+                                                    <div class="con">
+                                                        <div class="avatar">VP</div>
+                                                        <div class="info">
+                                                            <h4>Dhanalakshmi</h4>
+                                                            <p>Software Development Engineer</p>
+                                                            <p>Chennai</p>
+                                                            <p>ENGINEERING</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="node">
+                                            <div class="con">
+                                                <div class="avatar">KA</div>
+                                                <div class="info">
+                                                    <h4>Kaisar Ahmad Bhat</h4>
+                                                    <p>Software Development Engineer</p>
+                                                    <p>Chennai</p>
+                                                    <p>ENGINEERING</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="node">
+                                    <div class="con">
+                                        <div class="avatar">D2</div>
+                                        <div class="info">
+                                            <h4>Suriya Narayana</h4>
+                                            <p>Senior UI/UX Designer</p>
+                                            <p>Chennai</p>
+                                            <p>UI/UX DEVELOPMENT</p>
+                                        </div>
+                                        <button class="toggle" onclick="toggle(this)">+</button>
+                                    </div>
+                                    <div class="children" style="display:none;">
+                                        <div class="node">
+                                            <div class="con">
+                                                <div class="avatar">D2</div>
+                                                <div class="info">
+                                                    <h4>Harinee SK</h4>
+                                                    <p> UI/UX Designer</p>
+                                                    <p>Chennai</p>
+                                                    <p>UI/UX DEVELOPMENT</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="node">
+                                            <div class="con">
+                                                <div class="avatar">D2</div>
+                                                <div class="info">
+                                                    <h4>Thiruvadi Nainar M</h4>
+                                                    <p> UI/UX Designer</p>
+                                                    <p>Chennai</p>
+                                                    <p>UI/UX DEVELOPMENT</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="node">
+                                            <div class="con">
+                                                <div class="avatar">D2</div>
+                                                <div class="info">
+                                                    <h4>Dhanalakshmi G</h4>
+                                                    <p> UI/UX Designer</p>
+                                                    <p>Chennai</p>
+                                                    <p>UI/UX DEVELOPMENT</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                               
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+        <script src="script.js"></script>
+
+</body>
+
+</html>

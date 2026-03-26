@@ -1,0 +1,189 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+}
+
+main {
+  padding: 30px;
+  display: grid;
+
+}
+
+#box {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.box1 {
+  display: flex;
+  flex-direction: column;
+}
+
+h1 {
+  /* font-size: 25px; */
+  margin-bottom: 10px;
+  color: palevioletred;
+  font-weight: lighter;
+}
+
+.box1>p {
+  margin-bottom: 10px;
+}
+
+.box1c img {
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+}
+
+.box1 ul {
+  list-style: none;
+}
+
+.box1 ul li p {
+  /* font-size: 14px; */
+}
+
+#boxs {
+  display: grid;
+  grid-template-columns: 2fr 2fr;
+  gap: 20px;
+  align-items: center;
+}
+
+#boxes {
+  display: grid;
+  grid-template-columns: 2fr 2fr;
+  gap: 20px;
+  align-items: center;
+}
+
+h1 {
+  /* font-size: 28px; */
+}
+
+h2 {
+  margin-top: 20px;
+  /* font-size: 18px; */
+  color: palevioletred;
+  border-top: 2px solid palevioletred;
+  border-bottom: 2px solid palevioletred;
+  display: inline-block;
+
+  padding-bottom: 4px;
+}
+
+h3 {
+  margin-top: 10px;
+  /* font-size: 15px; */
+}
+
+p {
+  /* font-size: 14px; */
+  line-height: 1.5;
+}
+
+ul {
+  padding-left: 18px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+#boxs .boxs1 ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+}
+
+#boxs .boxs1 ul li {
+  list-style: none;
+  background: pink;
+  padding: 5px;
+  border-radius: 6px;
+  /* font-size: 12px; */
+  margin-top: 5px;
+}
+
+.lang {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.box11c {
+  text-align: right;
+
+}
+
+.box11c ul li p i {
+  color: red;
+
+}
+
+.icons {
+  background-color: red;
+}
+
+.l1 p em {
+  color: palevioletred;
+}
+
+#boxes .flexboxes ul li {
+  list-style: none;
+}
+
+.flexboxes ul li ::before {
+  content: '-  ';
+  color: palevioletred;
+}
+
+.flexboxes .left {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 10px;
+}
+
+@media (max-width:650px) {
+  #box {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.5cm;
+  }
+
+  .box1c {
+    align-items: center;
+  }
+
+  .box11c {
+    text-align: left;
+  }
+
+  #boxes {
+    display: flex;
+    flex-direction: column;
+  }
+}
+@media (min-width:1050px){
+ h1{
+  font-size: 30px;
+ }
+ h2{
+  font-size: 28px;
+ }
+ h3{
+  font-size: 25px;
+ }
+ p{
+  font-size: 20px;
+ }
+}

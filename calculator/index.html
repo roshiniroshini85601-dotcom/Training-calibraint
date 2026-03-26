@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+    <div class="outer">
+        <div class="toptop">
+            <div class="top1">
+                <img src="uplogo (1).png">
+            </div>
+            <div class="top1">
+                <img src="uplogo (2).png">
+            </div>
+        </div>
+
+        <div class="blinkout">
+            <div id="blinks" class="blink">
+                <input type="text" autofocus id="display">
+
+            </div>
+        </div>
+        <div class="top">
+            <div class="topbot">
+                <div class="topbot1">
+                    <img src="ico1 (1).png">
+                </div>
+                <div class="topbot1 click" id="toggleBtn">
+                    <img src="ico1 (2).png">
+                </div>
+                <div class="topbot1">
+                    <img src="ico1 (3).png">
+                </div>
+            </div>
+        </div>
+
+        <div class="line">
+        </div>
+
+        <div class="bottom">
+            <div class="fivebox">
+                <div class="first">
+                    <div class="first1 excol">
+                        <button onclick="clearDisplay()">AC</button>
+                    </div>
+                    <div class="first1 excol">
+                        <button onclick="clearLast()"><i class="bi bi-backspace"></i></button>
+                    </div>
+                    <div class="first1 excol">
+                        <button onclick="changesign()">+/-</button>
+                    </div>
+                    <div class="first1 excol">
+                        <button onclick="append('/')"><i class="bi bi-slash-lg"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="first">
+                    <div class="first1">
+                        <button onclick="append('7')">7</button>
+                    </div>
+                    <div class="first1">
+                        <button onclick="append('8')">8</button>
+                    </div>
+                    <div class="first1">
+                        <button onclick="append('9')">9</button>
+                    </div>
+                    <div class="first1 excol">
+                        <button onclick="append('*')"><i class="bi bi-x-lg"></i></button>
+                    </div>
+                </div>
+                <div class="first">
+                    <div class="first1">
+                        <button onclick="append('4')">4</button>
+                    </div>
+                    <div class="first1">
+                        <button onclick="append('5')">5</button>
+                    </div>
+                    <div class="first1">
+                        <button onclick="append('6')">6</button>
+                    </div>
+                    <div class="first1 excol">
+                        <button onclick="append('-')"><i class="bi bi-dash-lg"></i></button>
+                    </div>
+                </div>
+                <div class="first">
+                    <div class="first1">
+                        <button onclick="append('1')">1</button>
+                    </div>
+                    <div class="first1">
+                        <button onclick="append('2')">2</button>
+                    </div>
+                    <div class="first1">
+                        <button onclick="append('3')">3</button>
+                    </div>
+                    <div class="first1 excol">
+                        <button onclick="append('+')"><i class="bi bi-plus-lg"></i></button>
+                    </div>
+                </div>
+                <div class="first">
+                    <div class="first1">
+                        <button onclick="append('%')">%</button>
+                    </div>
+                    <div class="first1">
+                        <button onclick="append('0')">0</button>
+                    </div>
+                    <div class="first1">
+                        <button onclick="append('.')">.</button>
+                    </div>
+                    <div class="first1 excol1">
+                        <button onclick="result()">=</button>
+                    </div>
+                </div>
+            </div>
+            <div class="fivebox second">
+                <div class="first">
+                    <div class="first1 excol">
+                        <button>2nd</button>
+                    </div>
+                    <div class="first1 excol">
+                        <button onclick="append('(')">(</button>
+                    </div>
+                    <div class="first1 excol">
+                        <button onclick="append(')')">)</button>
+                    </div>
+                    <div class="first1 excol">
+                        <button>1/<i class="bi bi-x-lg"></i></button>
+                    </div>
+                </div>
+                <div class="first">
+                    <div class="first1">
+                        <button>x&sup2</button>
+                    </div>
+                    <div class="first1">
+                        <button>x&sup3</button>
+                    </div>
+                    <div class="first1">
+                        <button>x!</button>
+                    </div>
+                    <div class="first1 excol">
+                        <button>&radic;x</button>
+                    </div>
+                </div>
+                <div class="first">
+                    <div class="first1">
+                        <button>lg</button>
+                    </div>
+                    <div class="first1">
+                        <button>sin</button>
+                    </div>
+                    <div class="first1">
+                        <button>cos</button>
+                    </div>
+                    <div class="first1 excol">
+                        <button>tanh</button>
+                    </div>
+                </div>
+                <div class="first">
+                    <div class="first1">
+                        <button>ln</button>
+                    </div>
+                    <div class="first1">
+                        <button>sinh</button>
+                    </div>
+                    <div class="first1">
+                        <button>cosh</button>
+                    </div>
+                    <div class="first1 excol1">
+                        <button>tanh</button>
+                    </div>
+                </div>
+                <div class="first">
+                    <div class="first1">
+                        <button>Deg</button>
+                    </div>
+                    <div class="first1">
+                        <button>e<Sup>x</Sup></button>
+                    </div>
+                    <div class="first1">
+                        <button>&pi;</button>
+                    </div>
+                    <div class="first1 excol">
+                        <button>Rand</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
